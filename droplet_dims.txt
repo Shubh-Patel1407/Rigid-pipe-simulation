@@ -1,0 +1,558 @@
+Page 1: facial tension, channel wettability, and fluid density, with a focus on their implementations and actuation
+Page 1: vantages: a small volume of reagents consumed, massive pro-
+Page 1: volume ratio that facilitates fast reaction, and independent
+Page 1: droplet volumes, typically from femtolitres to nanolitres, is
+Page 1: such as several hundred nanometers in diameter, for the pro-
+Page 1: well-controlled sequences of droplets with different volumes,
+Page 1: for example, multi-volume droplet digital polymerase-chain-
+Page 1: netic targets. 13 Aside from commonly used passive methods,
+Page 1: passive microfluidic devices, introduction of one immiscible
+Page 1: Channel confinement plays a dominant role in the squeezing
+Page 1: principle of minimum interfacial energy. In these cases, vis-
+Page 2: with deterministic cell numbers. 20 According to the nature of
+Page 2: continuous phase fluids preferentially wet the channel walls,
+Page 2: droplet generation in section 2. We summarize the com-
+Page 2: 2. Dimensionless numbers
+Page 2: physical effects, such as force balance. Dimensionless num-
+Page 2: To explore the key dimensionless numbers characterizing the
+Page 2: mal waves and resonance, numerical simulation and nonlinear
+Page 3: with the continuum hypothesis. 27 The incompressible conti-
+Page 3: The momentum equation is the well-known Navier –Stokes
+Page 3: unit volume. The left side of eqn (2) describes inertial accel-
+Page 3: right side represents force densities (forces per unit volume). 28
+Page 3: mal velocity at the immiscible interface:
+Page 3: forces via tuning fluid velocity and material properties including viscosity, interfacial tension, channel wettability, and fluid density.
+Page 4: guments are derived. Considering a volume of fluid flowing
+Page 4: scaling, we can develop several dimensionless numbers use-
+Page 4: fines a dimensionless number. The Reynolds number Re rep-
+Page 4: tion, Reynolds number is rarely used. During the process of
+Page 4: meeting at the junction to form an immiscible interface,
+Page 4: three dimensionless numbers that characterize the relative
+Page 4: Among them, the most commonly used one is the capillary
+Page 4: number Ca, which is the ratio of viscous stress to capillary
+Page 4: number in characterizing microfluidic droplet generation. In
+Page 4: number We in the form of,
+Page 4: Re Reynolds number
+Page 4: Ca Capillary number
+Page 4: We Weber number
+Page 4: Bo Bond number
+Page 5: fγ, yields the Bond number Bo,
+Page 5: Another two dimensionless numbers are also relevant: the
+Page 5: Fig. 2 Schematic of various microfluidic device geometries (not to scale). (a) Cross-flow. (i) “T-junction” where the continuous and dispersed
+Page 5: phase fluids meet perpendicularly ( θ =9 0 °). (ii) “T-junction” in which the two fluids intersect at an angle θ (0° < θ < 90°). (iii) “Head-on” geometry
+Page 5: (θ = 180 °). (iv) Y-shaped junction with intersection angle of θ (0° < θ < 180°). (v) Double T-junction with droplet pairs generated at the same loca-
+Page 5: tion. (vi) Double T-junction that produces droplet pairs at separated parallel T-junctions. (vii) “K-junction”. (viii) “V-junction”. (b) Co-flow. (i) Quasi-
+Page 5: 2D planner co-flow. (ii) 3D co-flow. (c) Flow-focusing. (i) Axisymmetric flow-focusing geometry. (ii) Planner flow-focusing geometry. (iii) Micr o-
+Page 5: step. (ii) Vertical step. The inlet channel has a high aspect ratio, and the reservoir is wider and deeper, with an abrupt topographic step in between
+Page 5: the inlet channel and the reservoir. (e) Microchannel emulsification. (i) Grooved-type microchannel. (ii) Straight-through microchannel. (f) Me m-
+Page 5: brane emulsification. (i) Direct membrane emulsification. (ii) Premix membrane emulsification. Q, w, h, and Δz denote the volumetric flow rate,
+Page 5: channel width, channel height, and horizontal distance from the end of the dispersed microchannel to the orifice entrance, respectively. For planar
+Page 5: devices, the channel height h is uniform. In the case of the geometry with a circular cross section, w represents the channel diameter. The sub-
+Page 5: scripts “c”, “d”, “o”, and “or” stand for the continuous phase, dispersed phase, outlet channel, and orifice, respectively. (a,vii) is reprinted with per-
+Page 6: The microfluidic channel provides the boundary of microflow
+Page 6: focusing geometries. The others employ variations of channel
+Page 6: step emulsification, microchannel emulsification, and mem-
+Page 6: frequently implemented as a T-junction, where the dispersed
+Page 6: T-junction device was first reported by Thorsen et al. 33 to pro-
+Page 6: deviation to the mean of the droplet radius) of droplets is
+Page 6: usually less than 2% in T-junctions.
+Page 6: phase is introduced from the main channel and the dis-
+Page 6: persed phase is fed from the side channel, the opposite was
+Page 6: also proposed in T-junctions by controlling the wetting prop-
+Page 6: erties of channel walls.
+Page 6: generator, T-junctions have recently been applied in design-
+Page 6: Variations in T-junction have been studied. A slightly dif-
+Page 6: ferent T-junction with arbitrary angle θ (Fig. 2a,ii) 38 was
+Page 6: T-junction is the “head-on device ”,41 where the dispersed and
+Page 6: continuous fluids are fed into the two straight channels from
+Page 6: 42 has similar features to that in typical T-junctions. Fur-
+Page 6: Y-shaped junction
+Page 6: A single T-junction with the above-mentioned simple
+Page 6: let pairs in microchannels. A double T-junction (Fig. 2a,v)
+Page 6: same junction alternately. Droplets can also be generated
+Page 6: separately at different locations in the main channel and
+Page 6: generator Fabrication technique Droplet production rate Minimum droplet size Monodispersity
+Page 6: polyĲmethyl methacrylate) (PMMA), and poly Ĳurethane), by
+Page 6: Limited by channel
+Page 6: larger than 10 μm33
+Page 6: Step emulsification devices are made with PMMA by
+Page 6: Microchannel
+Page 6: Microchannel array devices are fabricated with silicon by
+Page 6: microchannel
+Page 6: 1 μm (ref. 86) CV <5%
+Page 6: with nickel by LIGA process, aluminium and stainless steel
+Page 6: ∼0.1 μm (ref. 86) CV ∼20%
+Page 7: then flushed into a wider channel to initiate fusion. 46 In ad-
+Page 7: dition, a parallel dual T-junction that produces droplet pairs
+Page 7: in two parallelized T-junctions (Fig. 2a,vi) was proposed to
+Page 7: achieve this goal, modified T-junctions such as K-junc-
+Page 7: 48,49 (Fig. 2a,vii) and V-junction 50,51 (Fig. 2a,viii) were in-
+Page 7: strategies include the integration of parallel T-junction drop-
+Page 7: Umbanhowar et al. 54 Co-flow configurations can either be
+Page 7: lary54,55,57 into a rectangular microchannel or a square glass
+Page 7: microchannel wd (Fig. 2b) when droplets are produced in drip-
+Page 7: To produce smaller droplets, it is recommended to use flow-
+Page 7: focusing devices, where the two immiscible fluids are hydrody-
+Page 7: into two types: 3D axisymmetric
+Page 7: monodisperse micron-sized droplets in a surrounding gas
+Page 7: stream60 using the axisymmetric flow-focusing configuration as
+Page 7: focusing devices, 3D axisymmetric flow-focusing devices avoid
+Page 7: issues like wetting of channel walls by the dispersed phase,
+Page 7: channel confinement through which a sharp change in capil-
+Page 7: high aspect ratio inlet channel gives its way into droplets
+Page 7: channel confinement in the reservoir
+Page 7: with high volume fraction of the dispersed phase. More re-
+Page 7: the resultant smallest droplet has its diameter about two to
+Page 7: three times the height of the inlet channel hc, such that sub-
+Page 7: micron droplets could be generated via scaling hc down to
+Page 7: multiple channels for high-throughput droplet production,
+Page 7: inlet channels,
+Page 7: 75 and numbering the dispersed channels up
+Page 7: is using a gradual transition of channel height 78 instead of a
+Page 7: sudden change from the inlet channel to the reservoir. The
+Page 7: depends on the channel geometry and is weakly influenced
+Page 8: ations in channel height. In addition, high-throughput gener-
+Page 8: lel nozzles. Another variation is the emulsification method of
+Page 8: which a deeper channel feeds the continuous cross flow to
+Page 8: constriction and bypasses into the dispersed inlet channel of
+Page 8: generation against flow rate fluctuations. Furthermore, pump-
+Page 8: 3.5 Microchannel emulsification
+Page 8: In microchannel emulsification, the dispersed phase is forced
+Page 8: through the inlet channel and then fragments into droplets at
+Page 8: the end of the channel. Microchannel emulsification can be di-
+Page 8: 86,87 grooved-type microchannel (Fig. 2e, i)
+Page 8: and straight-through microchannel (Fig. 2e,ii). To achieve high
+Page 8: throughput, microchannel arrays are usually implemented. 88
+Page 8: The grooved-type microchannel arrays were first fabricated by
+Page 8: channels incorporated on one chip and the continuous flow
+Page 8: ter droplets. Compared with grooved-type microchannel arrays,
+Page 8: microchannel arrays, the rectangular microchannel (Fig. 2e,ii) is
+Page 8: better than the circular shape and can be either symmetric 93 or
+Page 8: asymmetric.94–96 However, the monodispersity of droplets is se-
+Page 8: riously constrained by channel dimensions. To produce uni-
+Page 8: form droplets (CV <2%), an aspect ratio of channel height to
+Page 8: width must be larger than three. 97
+Page 8: ing104,105 and vibrating. 106,107 The most commonly used
+Page 8: predetermined volume by using micro-patterned chan-
+Page 8: 122,123 where a long microchannel connects large num-
+Page 8: phase flow is controlled by either syringe pumps that supply
+Page 8: droplet formation, energy introduced from the syringe pumps
+Page 8: dispersed phase occurs. 23 Despite the complexity of channel
+Page 8: transitional mode of droplet generation in most commonly
+Page 9: with squeezing mode is larger than the channel dimension
+Page 9: smaller than channel dimension and monodisperse (Fig. 3b),
+Page 9: be as small as submicrometer-scale and monodisperse
+Page 9: capillary numbers (Fig. 3f).
+Page 10: ratio and channel dimension. ε and δ are of order
+Page 10: 2)+ ζφ Eqn (13). Expression for predicting droplet volume in
+Page 10: T-junctions by taking leakage into account.
+Page 10: 2)= αf + ζfφ Eqn (14). Prediction of droplet volume in flow-focusing
+Page 10:  Eqn (20) and (21). Prediction of droplet volume in
+Page 10: 2)= αlag + αfill + ζneckφ Eqn (23). Prediction of droplet volume based on
+Page 10: Eqn (25), jet diameter in narrowing jetting regime. 161
+Page 10: djet/wo =( φ/2)1/2 Eqn (26), jet diameter in narrowing jetting regime
+Page 10: D/djet =[ 3π/(2k*)]1/3 Ratio of droplet diameter and jet diameter in
+Page 10: diameter in narrowing jetting regime.
+Page 10: Eqn (29), jet diameter in widening jetting regime. 59
+Page 10: D ∼ (Qd/uc)1/2 Eqn (30), scaling of droplet diameter in widening
+Page 10: diameter in both narrowing and widening jetting
+Page 11: continuous-phase capillary number between squeezing and
+Page 11: number, such as Ca
+Page 11: c <OĲ10−2) in T-junctions, 128–130 where
+Page 11: viscous stress gives way to the confinement of channel walls.
+Page 11: junction region in cross-flow,
+Page 11: uid interface and the opposing channel wall decreases. Once
+Page 11: ated droplet is confined by channel walls, adopting a plug-
+Page 11: 135 in a numerical study and
+Page 11: measure pressures in T-junction 136 and flow-focusing 137
+Page 11: junction region and then necks, the continuous-phase pres-
+Page 11: diminishes with the increasing of capillary number Ca c.
+Page 11: Lp to the continuous phase channel width wc (such as in T-
+Page 11: junctions, Fig. 2a,i), Lp/wc. To preliminarily determine the di-
+Page 11: is usually divided into two stages in T-junctions. 129,138,139
+Page 11: First, the dispersed-liquid tip fills and blocks the junction re-
+Page 11: = Qc/(hwc), with h being the channel height. During the sec-
+Page 11: is the dispersed channel width, Fig. 2a,i). Accordingly, the
+Page 11: Depending on the channel geometry, various groups of ε and
+Page 11: numerical141–143 works. Eqn (12) suggests that, in squeezing
+Page 11: angular microchannels, where the leakage of continuous
+Page 11: fluid from the gutters between liquid interface and channel
+Page 11: and bubble volume V without fitting parameters in T-
+Page 11: junctions,
+Page 11: where Vfill is the droplet/bubble volume at the end of the first
+Page 11: “filling” stage depending only on channel geometry, and ζT
+Page 11: consistent with eqn (12) in that the droplet volume V can be
+Page 11: the volume of droplet in flow-focusing geometries by accu-
+Page 11: the junction during the necking stage. The model of eqn (14)
+Page 11: rate ratio, and continuous-phase capillary number. Based on
+Page 11: the prediction of droplet volume, the droplet generation fre-
+Page 11: 4.1.2 Dripping. As capillary number Ca
+Page 11: the dispersed nozzle in cross-flow and co-flow geometries, or
+Page 11: channels, so that the droplet retains a spherical shape with
+Page 11: its size smaller than the channel dimension (Fig. 3b). Given a
+Page 12: The droplet diameter D can be scaled, by simply balancing
+Page 12: the nozzle with L =2 hwd/(h + wd) in 2D geometries and L =
+Page 12: other values such as −0.25 numerically observed by van der
+Page 12: the shielding effect of the dispersed nozzle: F
+Page 12: Umbanhowar et al. 54 found the dimensionless droplet diame-
+Page 12: 2uc). Commonly, Qd is negligible compared
+Page 12: (16). Depending on different values of nozzle diameter wd,
+Page 12: tension forces as used by Umbanhowar et al. 54 and approxi-
+Page 12: the diameter of the focusing orifice. By assuming the condi-
+Page 12: pointed out that droplet diameter D
+Page 12: the continuous-phase capillary number Ca c at the dispersed
+Page 12: nozzle. A single universal value of the fitting parameter Ca cri
+Page 12: = 0.1 is applicable to a wide range of flow rates, channel di-
+Page 12: Eqn (18) can be generalized to predict droplet diameter in
+Page 12: lection microchannel of the cross-sectional area Ar. In this
+Page 12: focusing geometry with a square collection microchannel.
+Page 12: droplet diameter D is assumed to be larger than the nozzle
+Page 12: diameter wd in eqn (15) –(18), e.g. D
+Page 12: > 1. This assumption is
+Page 12: Moreover, the influence of viscosity ratio on droplet diameter
+Page 12: h) the hydraulic diameter of the continuous-phase micro-
+Page 12: channel, and β the ratio of the droplet velocity ud to the aver-
+Page 12: sionless droplet diameter D
+Page 12: all investigated capillary number Ca c and viscosity ratio λ.
+Page 13: let diameter D as viscosity ratio λ increases at a fixed capillary
+Page 13: number Ca c, which was however not observed. 155 Instead, the
+Page 13: measured droplet diameter appears to depend weakly on the
+Page 13: tion, fre drop =6 Qd/(πD3), provided that droplet diameter D is
+Page 13: ing–dripping transition in their numerical simulations; Liu
+Page 13: pressure, the droplet size depends on both capillary number
+Page 13: solely depends on the capillary number. Semi-empirical
+Page 13: perimental and numerical data respectively with the scaling
+Page 13: force ( Fv ≈ ηcQcb/(wc − b)2 with b being the depth of droplet
+Page 13: penetration into the continuous channel) and squeezing pres-
+Page 13: analytical formula for the prediction of droplet volume in
+Page 13: where Γ = wd/wc is the channel width ratio, and b
+Page 13: Eqn (20) includes the influence of channel geometry Γ,i n
+Page 13: addition to flow rate ratio and capillary number, on droplet
+Page 13: volume. This approximate model agrees reasonably well with
+Page 13: numerical
+Page 13: underpredicts the droplet volume and does not consider the
+Page 13: into the injection channel of dispersed fluid after the previ-
+Page 13: ing but also the droplet volume. 160 Taking the three stages
+Page 13: model in T-junctions
+Page 13: ences of channel width ratio, channel aspect ratio ( h/wc), flow
+Page 13: rate ratio, viscosity ratio, and capillary number on droplet
+Page 13: volume and droplet generation frequency and is with a ±10%
+Page 13: emits from the dispersed channel and ultimately breaks up
+Page 13: curs when the sum of viscous forces exerted by continuous-
+Page 13: sion forces, summarized by Ca
+Page 13: this force balance argument, jetting in co-flow geometries
+Page 13: stream with a thinner diameter. The widening jet is, however,
+Page 14: nozzle to the end of the jet), and droplet diameter D.I n
+Page 14: narrowing jetting regime, the jet diameter djet can be approxi-
+Page 14: mated as the diameter of an unperturbed jet with constant
+Page 14: dispersed fluids at low Reynolds number: η
+Page 14: solving Stokes equations, the jet diameter is found to be, 161
+Page 14: where wo is the diameter of the outlet channel with a circular
+Page 14: numerically.161
+Page 14: bations with the maximum growth rate and wavelength λ
+Page 14: To estimate droplet diameter D, the volume of the droplet is
+Page 14: assumed to be equal to the volume of the jet with wavelength
+Page 14: mensionless wave number ( k* = kdjet/2, with k being the wave
+Page 14: number), the droplet diameter D is scaled with djet as D/djet =
+Page 14: less wavenumber k* depends on the viscosity ratio and can
+Page 14: equations fail to predict the jet diameter d
+Page 14: where ωi,max is the maximum growth rate of the capillary per-
+Page 14: ωi,max also depends on jet diameter djet.59 The droplet volume
+Page 14: This simple scaling argument has been validated by experi-
+Page 14: jet diameter d
+Page 14: determined experimentally. The dimensionless wavenumber
+Page 15: phenomenon now commonly known as tip-streaming.
+Page 15: magnitude smaller than the injection nozzle in radius. In
+Page 15: such a way, micrometer and even submicron-sized droplets
+Page 15: numerical simulations further unveiled the mechanism of
+Page 15: number of external straining fluid is above a critical value.
+Page 15: phase capillary number Ca
+Page 15: with extremely thin jet diameter.
+Page 15: overcome the capillary pressure at the injection nozzle, there-
+Page 15: mentum diffusion, and the fine jet is thus almost a cylinder
+Page 15: number Ca cri is a function of viscosity ratio λ and flow rate
+Page 15: made arbitrarily thin (down to the continuum limit) without
+Page 16: erated in periodic sequences. The number of droplets in one sequence increases as the continuous-phase capillary number increases (from left to
+Page 16: d is smaller than the minimum flow rate Qmin, the recirculation cell is
+Page 16: large and penetrates into the dispersed nozzle, in which case tip-multi-breaking takes place. (e) Droplet size distribution in the form of “constant–
+Page 16: decreasing”. (f) Droplet size distribution in the form of “increasing–constant–decreasing”. (g) Temporal evolution of the tip diameter at the focusing
+Page 17: tem185 and later in a multi-section flow-focusing junction. 186
+Page 17: dispersed flow Qd is below the minimum value Qmin (ref. 181,
+Page 17: phase capillary number Ca cri as a function of viscosity ratio λ,
+Page 17: 17 reported that the number of the drop-
+Page 17: phase capillary number Ca c in a microcapillary flow-focusing
+Page 17: liquid tip diameter at the focusing orifice. With the assump-
+Page 17: fice ( wor is the diameter of the focusing orifice), inertia domi-
+Page 17: cus to be unsteady. Both of the criteria suggest a minimum
+Page 17: jection capillary, consuming a large amount of momentum
+Page 17: a critical capillary number Ca cri which sets an upper limit for
+Page 17: the focusing orifice. The normalized droplet diameter D/d
+Page 17: where Ri is the radius of the ith droplet (Fig. 4h), and χ < 1i s
+Page 17: the common ratio. The common ratio χ can be determined
+Page 17: a correlation with the number of droplets n in the form of 1
+Page 18: droplets. For example, in multi-volume droplet digital PCR
+Page 18: 13 droplets with various volumes provide simulta-
+Page 18: droplet. Compared with single-volume digital PCR, MV-dPCR
+Page 18: range, and better resolution while reducing the total number
+Page 18: droplet trains with a tunable number of droplets and predict-
+Page 18: cations, for example, in the design of chemically communi-
+Page 18: generators with the step emulsification, the inlet channel
+Page 18: ity, thus stabilizing the interface between the two immiscible
+Page 18: 67 breakup at the junction where the two
+Page 18: channel and that of the droplet protrusion in the reservoir,
+Page 18: and hc are the width and height of the inlet channel, respec-
+Page 18: dispersed-phase capillary number Ca d, fre drop ∼ Cad, when φ
+Page 18: phase capillary number.
+Page 18: In jet-regime, the dispersed thread shrinks in its width
+Page 18: static shape of the tongue has been determined by numerical
+Page 18: 65 which implies a symmetry breaking in fila-
+Page 18: ment breakup even under symmetric flow conditions.
+Page 18: sorption in the first case, at equilibrium adsorption in the
+Page 19: fluid thread at a small surfactant Peclet number, Pe (the pa-
+Page 19: at the equilibrium value and then increases due to surfactant
+Page 19: pinch-off in microchannels. 210 The temporal variation of dy-
+Page 19: dripping transitional regime in T-junctions, based on which
+Page 19: droplet volume is well predicted with surfactants. Neverthe-
+Page 19: nates from the distinct degree of channel confinement be-
+Page 19: subsection, we briefly summarize the characteristics of hydro-
+Page 19: channel undergoes two stages:
+Page 19: width of wm, shrinks at a constant rate, then followed by a
+Page 19: the non-equilibrium capillary instability. A similar linear col-
+Page 19: and T-junction, as well.
+Page 19: minimal neck width scaling as w
+Page 19: radius r
+Page 19: straight microchannels (Fig. 5e), incompatible with rcri =
+Page 20: Fig. 5 Fluid instability of squeezing mode. (a) Upper diagram: evolution of the minimal width wm, and the axial curvature of the gas –liquid
+Page 20: of the minimal width wm of the simulated (equilibrium) interface ( V0 − Vthread, solid dots connected by solid lines) and the experimentally measured
+Page 20: minimal widths wm ((t − t0)q, unconnected symbols). Insets of “b–d” represent the equilibrium shape of the gas –liquid interface along the trajectory
+Page 20: leading to final breakup. The interface shown in inset “d” (rapid collapse stage) is also in equilibrium. (c) The gas thread of minimal width wm is first
+Page 21: 220 In this subsection, we briefly summarize the basic
+Page 21: base state, with complex wavenumber k = k
+Page 21: where ωi,max is the maximum temporal growth rate deter-
+Page 21: channels. Consistent with criterion eqn (37), a temporally un-
+Page 21: , and capillary number Ca c =8 ηcQc[1 + λ(α − 1)]2/
+Page 21: 2γ)( Rc, the inner radius of the cylindrical channel wall).
+Page 22: channels in which dripping is found to be promoted in com-
+Page 22: parison to cylindrical channels. Adopting lubrication approxi-
+Page 22: mation at low Reynolds numbers (neglecting inertia), eqn
+Page 22: tal identifications: (i) the neck diameter oscillates with expo-
+Page 22: neck diameter is sufficiently widened such that We
+Page 22: lary number Ca cri = 0.69 (with λ = 0.01) of the continuous
+Page 22: We are Reynolds number and Weber number of the dispersed liquid, respectively. (c) Top images: jet length increases with increasing continuous
+Page 22: capillary number Cout (Cout defined in ref. 225). The oscillations on the jet gradually die out as the length increases at the critical value, C*out.B o t -
+Page 22: analysis ( Win represents the dispersed phase Weber number). Below C*out the jet breaks due to an absolute instability, while above, it breaks due to
+Page 22: a convective instability. For these experiments λ = 0.01. (d) The critical capillary number, Ca * (defined in ref. 58) as a function of the viscosity ratio
+Page 23: pendent of dispersed Weber number We d (Fig. 6c).
+Page 23: ing from a nozzle, may exhibit self-sustained global modes
+Page 23: spatially between the injection and the focusing nozzle, emit-
+Page 23: niscus when the continuous-phase capillary number is below
+Page 23: with prescribed volume produced at a required frequency),
+Page 23: microchannel substrate is changed; in electrochemical reac-
+Page 23: the force-balance argument of active droplet generation.
+Page 23: tion of electric fields induces the migration and accumula-
+Page 24: cone, where droplets with a diameter less than 1 μm are gen-
+Page 24: Electrorheology DC pulse T-junction On-demand 295
+Page 24: T-junction Tunable 240
+Page 24: T-junction Tunable 242
+Page 24: Non-uniform field T-junction Tunable 237
+Page 24: nozzle
+Page 24: Optical Modifying fluid pressure Laser pulse T-junction On-demand 254
+Page 24: Marangoni effect Laser heating T-junction Tunable 308
+Page 24: Heating T-junction Tunable 302 and 303
+Page 24: Marangoni effect Heating T-junction Tunable 305 and 306
+Page 24: Off-chip valve T-junction On-demand 261 –265
+Page 24: SAW T-junction Tunable 276
+Page 24: Channel deformation/blocking Piezoelectric actuator Flow-focusing Tunable 269 –271
+Page 24: T-junction On-demand 267, 268 and 272
+Page 24: On-chip microvalve T-junction Tunable 13, 279, 280, 282, 287 and 291
+Page 25: (εd, the permittivity of dispersed phase) than εc.19 Numerical
+Page 25: channel (Fig. 7d,i) at a nearly constant speed before reaching
+Page 25: its equilibrium displacement.
+Page 25: 229 The maximum equilibrium
+Page 25: row channel with a high axial aspect ratio (ratio of channel
+Page 25: length L to equivalent radius wh/(w + h)). The secondary
+Page 25: Two methods of implementation have been demonstrated: inserting electrodes into the liquids, 194 or patterning indium tin oxide (ITO) electrodes
+Page 25: The black lines indicate the electric field lines. High voltage is applied to the left side inlet. Bottom: contour plot of the volume fraction of the dis -
+Page 26: effective capillary number Ca eff of the form Ca eff =C a c/(1 –
+Page 26: Be), where Be is the electric bond number. 228 The unstable
+Page 26: nonaxisymmetric instabilities when the electric field at the
+Page 26: forces per unit volume f
+Page 26: block the outlet channel. (c) Alignments of the clustered magnetic nanoparticles in the direction of the magnetic field. (i) Alignment parallel to th e
+Page 26: dispersed flow direction in a flow-focusing device. (ii) Alignment perpendicular to the dispersed flow direction in a T-junction. (d) Maximum con-
+Page 27: magnetic field matters. In T-junctions, the droplet size in-
+Page 27: junction, whereas the size decreases when the magnet is po-
+Page 27: a uniform magnetic field in T-junction, the in-plane application
+Page 27: but decreases in T-junction geometries as magnetic flux density
+Page 27: 240,243 However, in T-junction, the alignment is perpendicular
+Page 27: by the magnetic field but depends on the channel dimension.85
+Page 27: fixed channel dimension, increasing magnetic forces, or de-
+Page 27: channel.241 In the former case, the magnetic field accelerates
+Page 27: tip to move downstream and block the outlet channel
+Page 27: cations ranging from nucleic acid analysis, immunoassays,
+Page 27: forces may act on a fluid volume: centrifugal force f
+Page 27: ugal force is caused by the rotary motion of the microchannel
+Page 27: fluid breakup. Accordingly, two Bond numbers Bo
+Page 27: centrifugal droplet generation: dispenser nozzle, 247–249 flow-
+Page 28: gives a minimum rotation velocity: 247
+Page 28: with wd being the dispenser nozzle diameter. When the drop-
+Page 28: let detaches from the nozzle, the total surface tension force
+Page 28: πρdD3Ω2r/6), thereby the droplet diameter D is expressed
+Page 28: nozzle has been employed to produce alginate/chitosan
+Page 28: the nozzle and the surface of the cross-linking solution and
+Page 28: by using a multi-barrelled capillary nozzle, respectively.
+Page 28: with a micronozzle and Eppendorf tube in a swinging bucket. (c) Centrifugal flow-focusing configuration. The centrifugal force Fω and viscous drag
+Page 28: centrifugal cross-flow configuration. While surface tension Fσ indulges in maintaining the symmetric shape of the droplet, centrifugal force Fω and
+Page 28: on a spinning disk (inset A) and consists of an inlet chamber (red), a channel (red) which connects the inlet chamber to a step emulsification nozzle
+Page 29: the junction constriction and inertia coming from the trans-
+Page 29: on the channel geometry and Bond number Bo Ω, squeezing,
+Page 29: gramming the rotational speed, it is feasible to tailor the
+Page 29: channel with the rotation speed ranging from 104.72 rad s −1
+Page 29: to 167.55 rad s −1, the two Bond numbers are in the range of
+Page 29: pinch-off (Fig. 9d). In this circumstance,
+Page 29: ume V is ruled by V ∝ Ω−1, and droplet generation frequency
+Page 29: the nozzle geometry and interfacial tension. 82 Subsequently,
+Page 29: very high internal volume fractions of >97.2%. Parallelization
+Page 29: of 72 nozzles improves the droplet production rate up to
+Page 29: tance ( e.g., changing channel dimension) leads to variations
+Page 29: 254 To achieve this, initially, the immisci-
+Page 29: phase is set to be stable at the junction by adjusting flow
+Page 29: as a micropump to push water into the oil phase and pro-
+Page 29: maintaining high monodispersity (droplet volume variations
+Page 29: flow at the nozzle.
+Page 29: achievable regardless of the continuous flow rate, channel di-
+Page 29: where Vc is the critical volume for a drop protrusion to break
+Page 29: diameter of the microtubing, g the gravitational acceleration,
+Page 29: between the vibration location and injection nozzle.
+Page 29: is driven at either constant volumetric flow rate, 18 or constant
+Page 30: pressure,261 or pulsatile pressure. 265 The droplet volume is
+Page 30: flows in microchannels, the dispersed-phase flow rate Qd is
+Page 30: channel of length ld, and Rred is the flow resistance, scaling
+Page 30: as Rred ∼ ηdld/wdh3 for rectangular channels. Consequently,
+Page 30: prediction of droplet volume yields
+Page 30: Eqn (52) denotes that droplet volume is proportional to
+Page 30: c, droplet volume is inversely proportional
+Page 30: By programming the on –off cycle, sequences of droplets
+Page 30: with various volumes are produced, and independent control
+Page 30: over droplet volume and generation frequency is attainable.
+Page 30: droplet numbers per pulse by varying ΔPd and ton in a step
+Page 30: piezoelectric actuator to deform microchannels/cham-
+Page 30: pensed from the junction. The droplet size and generation
+Page 30: showed that droplet volume first increases linearly with the
+Page 30: consists of two microfluidic channels connected by a nozzle-like opening. A highly focused intense laser pulse induces a rapidly expanding cavita-
+Page 30: tion bubble to push the nearby water into the oil channel for droplet formation. (b) Schematic of dispersed fluid pressure perturbed by a mechani-
+Page 30: dispersed fluid inlet channel. (ii) Droplet generation actuated by SAW. Implementation in both T-junction and flow-focusing devices has been dem-
+Page 30: onstrated. (e) Schematic of on-chip valve actuation. (i) One actuation channel placed upstream of the junction. (ii) Two actuation channels located
+Page 30: aside the junction. (iii) Chopping of droplet generation by several actuation channels placed atop the downstream fluidic channel. The actuation
+Page 30: channels can also be placed aside the fluidic channel. (iv) Deformable droplet generator with an underneath actuation channel covering the entire
+Page 30: fluidic channel with a T-junction. This implementation is also applicable to flow-focusing devices. (a) is reproduced with permission from ref. 254 .
+Page 31: Different from channel deformation by the pulse of piezo-
+Page 31: duced during SAW actuation. The number of droplets is de-
+Page 31: rate and channel geometry.
+Page 31: ous droplet size in both flow-focusing 275 and T-junction. 276
+Page 31: crease in the inlet channel of the continuous phase. 275,276
+Page 31: grated into microfluidic devices and activated pneumatically
+Page 31: in actuation channels. Under valve actuation, the fluidic chan-
+Page 31: generation. The actuation channel, usually separated by a
+Page 31: membrane from the fluidic channel, can be placed upstream
+Page 31: of, at, and downstream of the junction, or covering the entire
+Page 31: fluidic channel (Fig. 10e). In implementation, the actuation
+Page 31: channel has been designed to locate aside,
+Page 31: derneath,280 and around 281 the fluidic channel, in which fab-
+Page 31: rication of aside actuation channels is easy, while the other
+Page 31: When located upstream of the junction, actuation valves
+Page 31: Both blocking and deformation of the dispersed channel
+Page 31: have been demonstrated by actuation channels.
+Page 31: the case of fluidic channel deformed by an actuation channel
+Page 31: used where the dispersed channel is initially closed by a
+Page 31: brane is deflected to open the dispersed channel. The degree
+Page 31: Valves located at the junction modulate drop generation
+Page 31: idic channel deformation or blocking. In the deformation
+Page 31: case, variations in junction dimension (Fig. 10e,ii) make the
+Page 31: 277–279 In the case of channel blocking, the volume of
+Page 31: or more choppers deflect the fluidic channel. The resultant
+Page 31: ator (Fig. 10e,iv) where the actuation channel lay underneath
+Page 31: the entire fluidic channel. By characterizing the deformation
+Page 31: of fluidic channel in response to the actuation pressure, Raj
+Page 31: and channel deformation, flow rate ratio, and viscosity ratio.
+Page 31: in dripping regime for a wider range of capillary number Ca c
+Page 31: produce droplets of size slightly smaller than the junction
+Page 32: ized and aggregate into chains/columns along the field direc-
+Page 32: tion (Fig. 11a). These chains/columns restrict the fluid flow
+Page 32: into the junction. When the electric field is decreased to a
+Page 32: critical value, the ER fluid rushes into the junction and
+Page 32: breaks off the water thread. By programming the electrical
+Page 32: to the formation of chains/columns under a magnetic field.
+Page 32: large enough (on the order of 100 nm to 10 μm) to dominate
+Page 32: Fig. 11 Active droplet generation via modifying material properties. (a) Schematic of chain and column formation with increasing electric field in
+Page 32: electrocapillary cases. (e) Effect of UV illumination for different flow rates of continuous fluid ( Qoil) and AzoTAB solution ( Qaq) in a flow-focusing
+Page 33: tain circumstances. In droplet generation with the dispersed
+Page 33: the increase in water droplet volume by almost two orders of
+Page 33: perature. Channel height also influences the correlation be-
+Page 33: tween droplet size and temperature. A decreased channel
+Page 33: ing301 and T-junction 302,303 configurations. In flow-focusing
+Page 33: depending on the channel dimension and flow rate ra-
+Page 33: face which is classified into tunable channel wettability in
+Page 33: 305 heating the liquid –nozzle contact line gave rise to
+Page 33: T-junction configuration, Miralles et al. 306 demonstrated the
+Page 33: the dispersed entrance of the junction.
+Page 33: centerline of the flow downstream of the junction. A dye (a
+Page 33: be forced to migrate with velocity um. Recent experiments
+Page 33: suggested that the migration velocity um is proportional to
+Page 33: the product of the channel width w and the mean tempera-
+Page 33: lar microchannels:309
+Page 33: um ∝ w〈∇T〉, (56)
+Page 34: ity against the basic flow in the microchannel, thus slowing
+Page 34: in both flow-focusing 307 and T-junction 308 microchannels. In
+Page 34: threshold, in which case the migration velocity um is larger
+Page 34: ferent dynamics of neck width evolution. During blocking,
+Page 34: the neck width thins exponentially but increases linearly with
+Page 34: are related by Hc + Hd = 0.5 h, with h being the channel
+Page 34: lium, 25% indium) and glycerol –NaOH solution are used as
+Page 34: (Fig. 11d) owing to the increase in capillary number Ca
+Page 34: 5.5.3 Channel wettability. Both optical and electrical con-
+Page 34: trols have been used to vary the wettability of the channel
+Page 34: control, the surfactant azobenzene trimethylammonium bro-
+Page 34: (trans) form upon UV (blue light) illumination, and the tran-
+Page 34: droplets; (iii) stabilizing the jet but expanding in its radius
+Page 34: channel substrate (Fig. 11f). Under applied voltage Ue,n o
+Page 35: on the fluidic resistance of the channel. Laplace pressure
+Page 35: contact angle of the dispersed liquid on the channel sub-
+Page 35: persed fluid into the microchannel can be achieved. 318
+Page 35: smaller than 10 μm in diameter in tip-streaming and conical
+Page 35: vapor bubbles in the co-flow sub-millimeter fluidic channels,
+Page 35: into microdroplets. The droplet diameter D is found to be
+Page 35: proportional to the vapor bubble diameter D
+Page 35: ducing uniform (CV of 2.2 –4.0%) microdroplets (43 –200 μm
+Page 35: in diameter) at a moderate generation frequency (1.3 –2000
+Page 35: droplets of size (down to submicrometer-scale) unrestricted
+Page 35: (e.g., capillary and Weber numbers) is critical for effective
+Page 35: flow, viscosity, interfacial tension, channel wettability and
+Page 35: diethylhexyl sodium sulphosuccinate 322) to tune interfacial
+Page 35: tension, and magnetowetting effect 296 to tune channel wetta-
+Page 35: variation in flow rate from syringe pumps. Using constant-
+Page 35: umes ( e.g., from femtolitre-scale to nanolitre-scale). This re-
+Page 35: quires the smart design of microfluidic junctions and
+Page 36: M. Romanowsky, H. C. Shum, B. Sun, A. S. Utada, M.
+Page 36: 5 T. T. Kong, J. Wu, K. W. K. Yeung, M. K. T. To, H. C. Shum
+Page 36: 6 T. T. Kong, J. Wu, M. To, K. W. K. Yeung, H. C. Shum and
+Page 36: 7 T. T. Kong, Z. Liu, Y. Song, L. Q. Wang and H. C. Shum,
+Page 36: 8 J. Wu, T. T. Kong, K. W. K. Yeung, H. C. Shum, K. M. C.
+Page 36: 19 Y. Li, M. Jain, Y. Ma and K. Nandakumar, Soft Matter ,
+Page 37: 54 P. B. Umbanhowar, V. Prasad and D. A. Weitz, Langmuir,
+Page 37: 82 F. Schuler, F. Schwemmer, M. Trotter, S. Wadle, R. Zengerle,
+Page 37: 84 F. Schuler, M. Trotter, M. Geltman, F. Schwemmer, S.
+Page 37: 95 S. Sugiura, T. Oda, Y. Izumida, Y. Aoyagi, M. Satake, A.
+Page 38: 101 M. Yasuda, T. Goda, H. Ogino, W. R. Glomm and H.
+Page 38: Cumming and M. T. Stillwell, Ind. Eng. Chem. Res. ,
+Page 38: Kumacheva and H. A. Stone, Appl. Phys. Lett. , 2004, 85,
+Page 38: 134 B. R. Benson, H. A. Stone and R. K. Prud'homme, Lab Chip ,
+Page 38: 141 A. Gupta and R. Kumar, Microfluid. Nanofluid. , 2010, 8,
+Page 39: 157 A. Gupta, S. M. S. Murshed and R. Kumar, Appl. Phys. Lett. ,
+Page 39: 161 A. Sauret and H. C. Shum, Int. J. Nonlinear Sci. Numer.
+Page 39: 195 K. J. Humphry, A. Ajdari, A. Fernández-Nieves, H. A. Stone
+Page 40: 213 N. M. Kovalchuk, E. Nowak and M. J. H. Simmons,
+Page 40: 244 O. Strohmeier, M. Keller, F. Schwemmer, S. Zehnle, D.
+Page 40: 255 A. Sauret, C. Spandagos and H. C. Shum, Lab Chip ,
+Page 40: 256 H. C. Shum, J. Varnell and D. A. Weitz, Biomicrofluidics,
+Page 40: 257 A. Sauret and H. C. Shum, Appl. Phys. Lett. , 2012, 100,
+Page 40: 258 J. Li, N. Mittal, S. Y. Mak, Y. Song and H. C. Shum,

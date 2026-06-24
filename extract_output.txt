@@ -1,0 +1,43 @@
+--- Page 1 ---
+facial tension, channel wettability, and fluid density, with a focus on their implementations and actuation
+vantages: a small volume of reagents consumed, massive pro-
+volume ratio that facilitates fast reaction, and independent
+droplet volumes, typically from femtolitres to nanolitres, is
+such as several hundred nanometers in diameter, for the pro-
+well-controlled sequences of droplets with different volumes,
+for example, multi-volume droplet digital polymerase-chain-
+netic targets. 13 Aside from commonly used passive methods,
+passive microfluidic devices, introduction of one immiscible
+Channel confinement plays a dominant role in the squeezing
+principle of minimum interfacial energy. In these cases, vis-
+--- Page 2 ---
+with deterministic cell numbers. 20 According to the nature of
+continuous phase fluids preferentially wet the channel walls,
+droplet generation in section 2. We summarize the com-
+2. Dimensionless numbers
+physical effects, such as force balance. Dimensionless num-
+To explore the key dimensionless numbers characterizing the
+mal waves and resonance, numerical simulation and nonlinear
+--- Page 3 ---
+with the continuum hypothesis. 27 The incompressible conti-
+The momentum equation is the well-known Navier –Stokes
+unit volume. The left side of eqn (2) describes inertial accel-
+right side represents force densities (forces per unit volume). 28
+mal velocity at the immiscible interface:
+forces via tuning fluid velocity and material properties including viscosity, interfacial tension, channel wettability, and fluid density.
+--- Page 4 ---
+guments are derived. Considering a volume of fluid flowing
+scaling, we can develop several dimensionless numbers use-
+fines a dimensionless number. The Reynolds number Re rep-
+tion, Reynolds number is rarely used. During the process of
+meeting at the junction to form an immiscible interface,
+three dimensionless numbers that characterize the relative
+Among them, the most commonly used one is the capillary
+number Ca, which is the ratio of viscous stress to capillary
+number in characterizing microfluidic droplet generation. In
+number We in the form of,
+Re Reynolds number
+Ca Capillary number
+We Weber number
+Bo Bond number
+--- Page 5 ---
